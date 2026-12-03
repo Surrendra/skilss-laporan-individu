@@ -1,0 +1,4 @@
+interface:
+  display_name: "Laporan Progress Individu"
+  short_description: "Laporan bulanan lintas repository ke Word"
+  default_prompt: "Gunakan $laporan-progress-individu untuk membuat laporan bulanan kontribusi saya dari beberapa repository menjadi .docx sesuai PDF referensi."
