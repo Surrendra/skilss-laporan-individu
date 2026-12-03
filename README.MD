@@ -51,9 +51,10 @@ Word berisi progres per proyek dengan bagian Sudah Dikerjakan, Sedang Dikerjakan
 Gunakan $laporan-progress-individu untuk merangkum progres November 2026.
 
 Repository:
-- /Users/surendramadeoffice/Docker/kanal-virtual-11/E-Office
-- /Users/surendramadeoffice/Docker/bmc/web_crisis_center
-- /Users/surendramadeoffice/Docker/notifikasi/notif
+- /Users/surendramadeoffice/Docker/gdas/
+- /Users/surendramadeoffice/Docker/gdas/balizoo
+- /Users/surendramadeoffice/Docker/calonpolisi-api
+- /Users/surendramadeoffice/Docker/sso-bali-zoo
 
 Author: zuren.dra96@gmail.com
 Zona waktu: Asia/Makassar.
@@ -251,3 +252,16 @@ Catatan:
 | Merapikan catatan yang sudah ditulis | Prompt 9 |
 
 Paket skill tersedia di [output/laporan-progress-individu.zip](output/laporan-progress-individu.zip). Perubahan pada source repository perlu disinkronkan ke skill personal agar pemakaian berikutnya menggunakan versi yang sama.
+
+## 1. REPOSITORY
+
+# PEMPROV BALI
+- /Users/surendramadeoffice/Docker/kanal-virtual-11/E-Office
+- /Users/surendramadeoffice/Docker/bmc/web_crisis_center
+- /Users/surendramadeoffice/Docker/notifikasi/notif
+
+# MEDIA CERIA
+- /Users/surendramadeoffice/Docker/gdas/
+- /Users/surendramadeoffice/Docker/gdas/balizoo
+- /Users/surendramadeoffice/Docker/calonpolisi-api
+- /Users/surendramadeoffice/Docker/sso-bali-zoo
