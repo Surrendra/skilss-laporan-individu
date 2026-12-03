@@ -1,4 +1,4 @@
 interface:
   display_name: "Laporan Progress Individu"
-  short_description: "Laporan bulanan lintas repository ke Word"
-  default_prompt: "Gunakan $laporan-progress-individu untuk membuat laporan bulanan kontribusi saya dari beberapa repository menjadi .docx sesuai PDF referensi."
+  short_description: "Laporan progres ke Word atau teks Done dan TO DO NEXT"
+  default_prompt: "Gunakan $laporan-progress-individu untuk merangkum progres saya lintas repository; pilih output Word sesuai referensi atau teks Done dan TO DO NEXT sesuai permintaan."

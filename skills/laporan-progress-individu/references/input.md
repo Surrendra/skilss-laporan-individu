@@ -1,5 +1,11 @@
 # Konfigurasi dan penggunaan
 
+## Pilihan format output
+
+Tentukan lewat prompt atau field `output_format`: `docx` (default), `text`, atau `both`. Agen memilih alur; `build_docx.py` khusus Word dan tidak membaca field ini untuk mengubah format. Untuk teks saja, gunakan `output-text.md` dan tampilkan langsung di chat; tidak perlu memanggil builder, menyalin aset, atau membuat file. Untuk keduanya, sintesis bukti sekali lalu gunakan hasil/status yang sama. `.txt` dibuat hanya bila diminta.
+
+Contoh prompt: “Output hanya teks biasa, format Done dan TO DO NEXT, setiap item diberi [Nama Proyek].” Word tetap tersedia lewat “Output .docx”, atau pilih “Output Word dan ringkasan teks”.
+
 Collector menggunakan Python 3.9+ (zoneinfo dan Git). Builder memerlukan python-docx. Gunakan runtime Documents bila tersedia.
 
 Contoh config.json, path relatif terhadap file konfigurasi:
